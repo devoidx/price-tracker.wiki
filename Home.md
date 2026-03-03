@@ -5,7 +5,7 @@ Welcome to the price-tracker wiki! I'm just using this to store ideas for future
 * Functionality to pause tracking for defined period of time (1 day, 1 week, 1month, forever)
 * Track prices across multiple sites
 * configurable default admin email address (.env)
-* admin user able to update user details
+* <del>admin user able to update user details<del>
 * multi-currency / locale?
 
 Quick wins
