@@ -10,7 +10,7 @@ Welcome to the price-tracker wiki! I'm just using this to store ideas for future
 
 Quick wins
 
-* Change password — currently there's no way for a user to update their own password from the UI
+* <del>Change password — currently there's no way for a user to update their own password from the UI<del>
 * <del>User profile page — let users update their email address and password in one place<del>
 * Confirm before scraping — show the last scraped price before triggering a manual scrape so users know what to expect
 * Dashboard sorting — let users sort/filter their product cards by price, name, last scraped, or biggest price drop
