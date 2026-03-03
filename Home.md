@@ -8,7 +8,7 @@ Welcome to the price-tracker wiki! I'm just using this to store ideas for future
 * <del>admin user able to update user details<del>
 * multi-currency / locale?
 
-Quick wins
+Quick?
 
 * <del>Change password — currently there's no way for a user to update their own password from the UI<del>
 * <del>User profile page — let users update their email address and password in one place<del>
@@ -17,7 +17,7 @@ Quick wins
 * Price change indicator on dashboard card — show a green/red arrow and percentage change since the previous scrape directly on the product card
 
 
-Medium effort
+Medium?
 
 * Price drop percentage alerts — instead of a fixed threshold, alert when price drops by X% (e.g. 10% off)
 * Multiple selectors per product — some sites change their HTML structure; a fallback selector list would make scraping more resilient
@@ -28,7 +28,7 @@ Medium effort
 * Dark mode — Chakra has built-in dark mode support, would be a nice addition
 
 
-Bigger features
+Bigger?
 
 * Browser extension — a Chrome/Firefox extension that adds a "Track this price" button on product pages, automatically filling in the URL and attempting to detect the selector
 * Price predictions — use simple linear regression on the price history to show a trend line and estimated future price on the graph
