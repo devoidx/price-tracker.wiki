@@ -10,31 +10,31 @@ Welcome to the price-tracker wiki! I'm just using this to store ideas for future
 
 Quick wins
 
-Change password — currently there's no way for a user to update their own password from the UI
-User profile page — let users update their email address and password in one place
-Confirm before scraping — show the last scraped price before triggering a manual scrape so users know what to expect
-Dashboard sorting — let users sort/filter their product cards by price, name, last scraped, or biggest price drop
-Price change indicator on dashboard card — show a green/red arrow and percentage change since the previous scrape directly on the product card
+* Change password — currently there's no way for a user to update their own password from the UI
+* User profile page — let users update their email address and password in one place
+* Confirm before scraping — show the last scraped price before triggering a manual scrape so users know what to expect
+* Dashboard sorting — let users sort/filter their product cards by price, name, last scraped, or biggest price drop
+* Price change indicator on dashboard card — show a green/red arrow and percentage change since the previous scrape directly on the product card
 
 
 Medium effort
 
-Price drop percentage alerts — instead of a fixed threshold, alert when price drops by X% (e.g. 10% off)
-Multiple selectors per product — some sites change their HTML structure; a fallback selector list would make scraping more resilient
-Scrape history/audit log — a per-product log showing every scrape attempt, timestamp, and result including errors
-Currency support — allow users to set a currency per product rather than defaulting to GBP
-Bulk import — let users paste a list of URLs to add multiple products at once
-Data export — download price history as CSV from the product detail page
-Dark mode — Chakra has built-in dark mode support, would be a nice addition
+* Price drop percentage alerts — instead of a fixed threshold, alert when price drops by X% (e.g. 10% off)
+* Multiple selectors per product — some sites change their HTML structure; a fallback selector list would make scraping more resilient
+* Scrape history/audit log — a per-product log showing every scrape attempt, timestamp, and result including errors
+* Currency support — allow users to set a currency per product rather than defaulting to GBP
+* Bulk import — let users paste a list of URLs to add multiple products at once
+* Data export — download price history as CSV from the product detail page
+* Dark mode — Chakra has built-in dark mode support, would be a nice addition
 
 
 Bigger features
 
-Browser extension — a Chrome/Firefox extension that adds a "Track this price" button on product pages, automatically filling in the URL and attempting to detect the selector
-Price predictions — use simple linear regression on the price history to show a trend line and estimated future price on the graph
-Shared wishlists — let users share a read-only view of their tracked products with others
-Ntfy/Telegram notifications — add a second notification provider alongside Gmail, selectable per user
-Public price history API — expose an unauthenticated read-only endpoint so users can embed price charts in other tools or dashboards like Grafana
-Mobile PWA — add a web app manifest so the app can be installed on a phone home screen and behaves like a native app
+* Browser extension — a Chrome/Firefox extension that adds a "Track this price" button on product pages, automatically filling in the URL and attempting to detect the selector
+* Price predictions — use simple linear regression on the price history to show a trend line and estimated future price on the graph
+* Shared wishlists — let users share a read-only view of their tracked products with others
+* Ntfy/Telegram notifications — add a second notification provider alongside Gmail, selectable per user
+* Public price history API — expose an unauthenticated read-only endpoint so users can embed price charts in other tools or dashboards like Grafana
+* Mobile PWA — add a web app manifest so the app can be installed on a phone home screen and behaves like a native app
 
 
