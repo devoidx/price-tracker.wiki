@@ -14,7 +14,7 @@ Quick?
 * <del>User profile page — let users update their email address and password in one place<del>
 * <del>Confirm before scraping — show the last scraped price before triggering a manual scrape so users know what to expect<del>
 * <del>Dashboard sorting — let users sort/filter their product cards by price, name, last scraped, or biggest price drop<del>
-* Price change indicator on dashboard card — show a green/red arrow and percentage change since the previous scrape directly on the product card
+* <del>Price change indicator on dashboard card — show a green/red arrow and percentage change since the previous scrape directly on the product card<del>
 
 
 Medium?
