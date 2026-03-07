@@ -7,6 +7,7 @@ Welcome to the price-tracker wiki! I'm just using this to store ideas for future
 * configurable default admin email address (.env)
 * <del>admin user able to update user details<del>
 * multi-currency / locale?
+* allow configurable SMTP server instead of gmail
 
 Quick?
 
