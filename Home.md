@@ -27,6 +27,8 @@ Medium?
 * Bulk import — let users paste a list of URLs to add multiple products at once
 * Data export — download price history as CSV from the product detail page
 * Dark mode — Chakra has built-in dark mode support, would be a nice addition
+* superadmin configurable list of FIREFOX sites
+* store source selectors so users don't have to enter selector when adding product from known source. viewable/edit(?) by admins?
 
 
 Bigger?
