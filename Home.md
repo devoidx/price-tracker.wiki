@@ -21,7 +21,7 @@ Quick?
 Medium?
 
 * Price drop percentage alerts — instead of a fixed threshold, alert when price drops by X% (e.g. 10% off)
-* Multiple selectors per product — some sites change their HTML structure; a fallback selector list would make scraping more resilient
+* <del>Multiple selectors per product — some sites change their HTML structure; a fallback selector list would make scraping more resilient<del>
 * Scrape history/audit log — a per-product log showing every scrape attempt, timestamp, and result including errors
 * Currency support — allow users to set a currency per product rather than defaulting to GBP
 * Bulk import — let users paste a list of URLs to add multiple products at once
